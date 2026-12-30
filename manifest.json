@@ -1,0 +1,9 @@
+{
+  "name": "InventoryArrows",
+  "version_number": "1.0.2",
+  "website_url": "",
+  "description": "Makes the inventory sorting arrows work while stacking is on, or hides them. Toggle in Mod Configs (needs ModUtils).",
+  "dependencies": [
+    "Thunderstore-unreal_shimloader-1.1.7"
+  ]
+}
