@@ -6,12 +6,20 @@ Made for **Voices of the Void Alpha 0.9.0n**.
 
 The game turns these arrows off while **Toggle Stacking** is ON, and it is ON by default. With this mod an arrow moves the whole stack one place up or down.
 
+**Arrows work with stacking on** (default)
+
+![Inventory with working arrows and stacking on](https://raw.githubusercontent.com/justdushk/inventory-arrows-by-jdshk/99683223d1389c48c91436c5d6d27efdea2f1c60/arrows-on-stacking.png)
+
+**Arrows hidden** (HideArrows is on)
+
+![Inventory without arrows](https://raw.githubusercontent.com/justdushk/inventory-arrows-by-jdshk/99683223d1389c48c91436c5d6d27efdea2f1c60/arrows-off.png)
+
 ## Settings
 
 **Settings -> Mod configs -> InventoryArrows -> HideArrows**
 
 - off (default): the arrows work.
-- on: the arrows are gone, item names take their place.
+- on: the arrows are gone and the column shrinks to the icons.
 
 The menu page comes from [ModUtils](https://thunderstore.io/c/voices-of-the-void/p/acitulen/ModUtils/), which starts only together with a mod that uses it (DigitalMapV2, OmniVision, DebugMod). Without it the mod still works, and the setting is at the top of `Scripts/main.lua`.
 
